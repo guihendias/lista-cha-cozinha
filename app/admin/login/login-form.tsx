@@ -14,7 +14,7 @@ export function LoginForm() {
         placeholder="Senha"
         autoFocus
         required
-        className="w-full rounded-xl border border-beige-dark px-4 py-3 text-sm outline-none transition-colors focus:border-lilac"
+        className="w-full rounded-xl border border-beige-dark px-4 py-3 text-sm outline-none transition-colors focus:border-wine"
         disabled={isPending}
       />
       {state?.error && (
@@ -23,7 +23,7 @@ export function LoginForm() {
       <button
         type="submit"
         disabled={isPending}
-        className="w-full rounded-xl bg-lilac py-3 text-sm font-medium text-white transition-colors hover:bg-lilac-dark disabled:opacity-50"
+        className="w-full rounded-xl bg-wine py-3 text-sm font-medium text-white transition-colors hover:bg-wine-dark disabled:opacity-50"
       >
         {isPending ? "Entrando..." : "Entrar"}
       </button>

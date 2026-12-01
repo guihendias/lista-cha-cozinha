@@ -18,7 +18,7 @@ export default function AdminError({
       <div className="flex gap-3">
         <button
           onClick={reset}
-          className="rounded-xl bg-lilac px-4 py-2 text-sm font-medium text-white hover:bg-lilac-dark"
+          className="rounded-xl bg-wine px-4 py-2 text-sm font-medium text-white hover:bg-wine-dark"
         >
           Tentar novamente
         </button>

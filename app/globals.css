@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-lilac: #C8A2C8;
-  --color-lilac-light: #E8D5E8;
-  --color-lilac-dark: #9B6F9B;
+  --color-wine: #7B2D3B;
+  --color-wine-light: #EAD3D7;
+  --color-wine-dark: #5C1F2B;
   --color-beige: #F5F0EB;
   --color-beige-dark: #E8DDD4;
   --color-gold: #C9A96E;

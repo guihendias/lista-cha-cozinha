@@ -33,7 +33,7 @@ export function EditGiftForm({ gift }: { gift: Gift }) {
               name="name"
               required
               defaultValue={gift.name}
-              className="mt-1 w-full rounded-lg border border-beige-dark px-3 py-2 text-sm outline-none focus:border-lilac"
+              className="mt-1 w-full rounded-lg border border-beige-dark px-3 py-2 text-sm outline-none focus:border-wine"
             />
           </label>
           <label className="block">
@@ -44,7 +44,7 @@ export function EditGiftForm({ gift }: { gift: Gift }) {
               name="category"
               required
               defaultValue={gift.category}
-              className="mt-1 w-full rounded-lg border border-beige-dark px-3 py-2 text-sm outline-none focus:border-lilac"
+              className="mt-1 w-full rounded-lg border border-beige-dark px-3 py-2 text-sm outline-none focus:border-wine"
             />
           </label>
         </div>
@@ -59,7 +59,7 @@ export function EditGiftForm({ gift }: { gift: Gift }) {
             type="url"
             required
             defaultValue={gift.image_url}
-            className="mt-1 w-full rounded-lg border border-beige-dark px-3 py-2 text-sm outline-none focus:border-lilac"
+            className="mt-1 w-full rounded-lg border border-beige-dark px-3 py-2 text-sm outline-none focus:border-wine"
           />
         </label>
         <label className="block">
@@ -72,7 +72,7 @@ export function EditGiftForm({ gift }: { gift: Gift }) {
             min={1}
             defaultValue={gift.quantity}
             required
-            className="mt-1 w-full rounded-lg border border-beige-dark px-3 py-2 text-sm outline-none focus:border-lilac"
+            className="mt-1 w-full rounded-lg border border-beige-dark px-3 py-2 text-sm outline-none focus:border-wine"
           />
         </label>
       </div>
@@ -95,7 +95,7 @@ export function EditGiftForm({ gift }: { gift: Gift }) {
         <button
           type="submit"
           disabled={isPending}
-          className="rounded-lg bg-lilac px-4 py-2 text-sm font-medium text-white hover:bg-lilac-dark disabled:opacity-50"
+          className="rounded-lg bg-wine px-4 py-2 text-sm font-medium text-white hover:bg-wine-dark disabled:opacity-50"
         >
           {isPending ? "Salvando..." : "Salvar"}
         </button>

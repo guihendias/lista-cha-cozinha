@@ -11,7 +11,7 @@ export default function AuthedAdminLayout({
       <header className="border-b border-beige-dark bg-white">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
           <Link href="/admin" className="font-serif text-xl text-text">
-            Admin <span className="text-lilac-dark">— Chá de Cozinha</span>
+            Admin <span className="text-wine-dark">— Chá de Casa Nova</span>
           </Link>
           <div className="flex items-center gap-4">
             <Link

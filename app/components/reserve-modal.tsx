@@ -74,7 +74,7 @@ export function ReserveModal({ gift, onClose }: ReserveModalProps) {
                   setName(e.target.value);
                   setError("");
                 }}
-                className="mb-1 w-full rounded-xl border border-beige-dark px-4 py-3 text-sm outline-none transition-colors focus:border-lilac"
+                className="mb-1 w-full rounded-xl border border-beige-dark px-4 py-3 text-sm outline-none transition-colors focus:border-wine"
                 autoFocus
                 disabled={isPending}
               />
@@ -93,7 +93,7 @@ export function ReserveModal({ gift, onClose }: ReserveModalProps) {
                 </button>
                 <button
                   type="submit"
-                  className="flex-1 rounded-xl bg-lilac py-3 text-sm font-medium text-white transition-colors hover:bg-lilac-dark disabled:opacity-50"
+                  className="flex-1 rounded-xl bg-wine py-3 text-sm font-medium text-white transition-colors hover:bg-wine-dark disabled:opacity-50"
                   disabled={isPending}
                 >
                   {isPending ? "Reservando..." : "Confirmar"}

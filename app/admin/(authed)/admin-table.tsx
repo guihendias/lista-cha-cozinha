@@ -109,7 +109,7 @@ export function AdminTable({ gifts: initialGifts }: AdminTableProps) {
         </div>
         <button
           onClick={() => setShowForm(!showForm)}
-          className="rounded-xl bg-lilac px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-lilac-dark"
+          className="rounded-xl bg-wine px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-wine-dark"
         >
           {showForm ? "Cancelar" : "+ Adicionar presente"}
         </button>
@@ -129,7 +129,7 @@ export function AdminTable({ gifts: initialGifts }: AdminTableProps) {
                 name="name"
                 required
                 placeholder="Ex: Jogo de Panelas"
-                className="mt-1 w-full rounded-lg border border-beige-dark px-3 py-2 text-sm outline-none focus:border-lilac"
+                className="mt-1 w-full rounded-lg border border-beige-dark px-3 py-2 text-sm outline-none focus:border-wine"
               />
             </label>
             <label className="block">
@@ -140,7 +140,7 @@ export function AdminTable({ gifts: initialGifts }: AdminTableProps) {
                 name="category"
                 required
                 placeholder="Ex: Panelas"
-                className="mt-1 w-full rounded-lg border border-beige-dark px-3 py-2 text-sm outline-none focus:border-lilac"
+                className="mt-1 w-full rounded-lg border border-beige-dark px-3 py-2 text-sm outline-none focus:border-wine"
               />
             </label>
           </div>
@@ -154,7 +154,7 @@ export function AdminTable({ gifts: initialGifts }: AdminTableProps) {
                 type="url"
                 required
                 placeholder="https://..."
-                className="mt-1 w-full rounded-lg border border-beige-dark px-3 py-2 text-sm outline-none focus:border-lilac"
+                className="mt-1 w-full rounded-lg border border-beige-dark px-3 py-2 text-sm outline-none focus:border-wine"
               />
             </label>
             <label className="block">
@@ -167,7 +167,7 @@ export function AdminTable({ gifts: initialGifts }: AdminTableProps) {
                 min={1}
                 defaultValue={1}
                 required
-                className="mt-1 w-full rounded-lg border border-beige-dark px-3 py-2 text-sm outline-none focus:border-lilac"
+                className="mt-1 w-full rounded-lg border border-beige-dark px-3 py-2 text-sm outline-none focus:border-wine"
               />
             </label>
           </div>
@@ -185,7 +185,7 @@ export function AdminTable({ gifts: initialGifts }: AdminTableProps) {
             <button
               type="submit"
               disabled={isCreating}
-              className="rounded-lg bg-lilac px-4 py-2 text-sm font-medium text-white hover:bg-lilac-dark disabled:opacity-50"
+              className="rounded-lg bg-wine px-4 py-2 text-sm font-medium text-white hover:bg-wine-dark disabled:opacity-50"
             >
               {isCreating ? "Adicionando..." : "Adicionar"}
             </button>
@@ -345,8 +345,8 @@ function StatusCell({ gift }: { gift: Gift }) {
 
   if (gift.reserved_count === 0) {
     return (
-      <span className="inline-flex items-center gap-1.5 rounded-full bg-lilac-light/40 px-2.5 py-1 text-xs text-lilac-dark">
-        <span className="h-1.5 w-1.5 rounded-full bg-lilac" />
+      <span className="inline-flex items-center gap-1.5 rounded-full bg-wine-light/40 px-2.5 py-1 text-xs text-wine-dark">
+        <span className="h-1.5 w-1.5 rounded-full bg-wine" />
         Dispon&iacute;vel
       </span>
     );

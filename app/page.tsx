@@ -15,7 +15,7 @@ export default async function Home() {
           className="pointer-events-none absolute inset-0 -z-10"
           style={{
             background:
-              "radial-gradient(ellipse 70% 60% at 50% 0%, rgba(200,162,200,0.12) 0%, transparent 70%), linear-gradient(to bottom, #fff 0%, #F5F0EB 100%)",
+              "radial-gradient(ellipse 70% 60% at 50% 0%, rgba(123,45,59,0.12) 0%, transparent 70%), linear-gradient(to bottom, #fff 0%, #F5F0EB 100%)",
           }}
         />
 
@@ -28,11 +28,11 @@ export default async function Home() {
           <div className="h-px flex-1 bg-gold" />
         </div>
 
-        <p className="text-[0.65rem] font-semibold tracking-[0.35em] uppercase text-lilac-dark">
-          Chá de Cozinha
+        <p className="text-[0.65rem] font-semibold tracking-[0.35em] uppercase text-wine-dark">
+          Chá de Casa Nova
         </p>
         <h1 className="mt-1 font-serif text-5xl font-normal text-text max-sm:text-4xl">
-          Mary & Gui
+          Isabela & Lucas
         </h1>
 
         {/* Ornament */}
@@ -46,7 +46,7 @@ export default async function Home() {
 
         <p className="mx-auto mt-5 max-w-sm text-sm leading-relaxed text-text-light">
           Estamos montando nosso lar! Escolha um presente da lista e nos ajude a
-          equipar nossa cozinha com muito carinho.
+          deixar nossa casa nova com a nossa cara.
         </p>
       </header>
 

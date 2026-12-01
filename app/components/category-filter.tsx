@@ -28,14 +28,14 @@ export function CategoryFilter({
             className={`relative shrink-0 rounded-full px-4 py-1.5 text-sm font-medium transition-colors ${
               active === cat
                 ? "text-white"
-                : "border border-beige-dark bg-white/80 text-text-light hover:border-lilac-light hover:text-text"
+                : "border border-beige-dark bg-white/80 text-text-light hover:border-wine-light hover:text-text"
             }`}
             whileTap={{ scale: 0.94 }}
           >
             {active === cat && (
               <motion.span
                 layoutId="activePill"
-                className="absolute inset-0 rounded-full bg-lilac"
+                className="absolute inset-0 rounded-full bg-wine"
                 transition={{ type: "spring", bounce: 0.2, duration: 0.35 }}
               />
             )}

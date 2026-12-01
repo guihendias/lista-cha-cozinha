@@ -31,7 +31,7 @@ export function GiftCard({ gift, onReserve, index }: GiftCardProps) {
       className={`group overflow-hidden rounded-2xl border border-beige-dark bg-white transition-all duration-300 ${
         isReserved
           ? "pointer-events-none"
-          : "cursor-pointer hover:border-lilac-light hover:shadow-[0_8px_32px_-4px_rgba(200,162,200,0.25)]"
+          : "cursor-pointer hover:border-wine-light hover:shadow-[0_8px_32px_-4px_rgba(123,45,59,0.25)]"
       }`}
       whileHover={isReserved ? {} : { y: -3 }}
     >
@@ -50,7 +50,7 @@ export function GiftCard({ gift, onReserve, index }: GiftCardProps) {
           />
           {/* Badge — overlaid on image */}
           {badge && (
-            <span className="absolute right-2 top-2 rounded-full bg-white/95 px-2 py-0.5 text-[0.6rem] font-semibold tracking-wide text-lilac-dark shadow-sm">
+            <span className="absolute right-2 top-2 rounded-full bg-white/95 px-2 py-0.5 text-[0.6rem] font-semibold tracking-wide text-wine-dark shadow-sm">
               {badge}
             </span>
           )}
@@ -67,7 +67,7 @@ export function GiftCard({ gift, onReserve, index }: GiftCardProps) {
         {/* Content */}
         <div className="flex flex-1 flex-col justify-between p-4">
           <div>
-            <span className="text-[0.6rem] font-semibold tracking-[0.18em] uppercase text-lilac-dark">
+            <span className="text-[0.6rem] font-semibold tracking-[0.18em] uppercase text-wine-dark">
               {gift.category}
             </span>
             {/* line-clamp-2 caps at 2 lines; min-h reserves 2 lines on desktop so buttons stay aligned */}
@@ -84,7 +84,7 @@ export function GiftCard({ gift, onReserve, index }: GiftCardProps) {
             ) : (
               <button
                 onClick={() => onReserve(gift)}
-                className="w-full rounded-xl bg-lilac py-2.5 text-sm font-medium text-white transition-colors hover:bg-lilac-dark active:scale-[0.98]"
+                className="w-full rounded-xl bg-wine py-2.5 text-sm font-medium text-white transition-colors hover:bg-wine-dark active:scale-[0.98]"
               >
                 Quero dar este presente
               </button>

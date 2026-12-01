@@ -15,9 +15,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Chá de Cozinha — Mary & Gui",
+  title: "Chá de Casa Nova — Isabela & Lucas",
   description:
-    "Lista de presentes para o chá de cozinha. Escolha um presente e nos ajude a montar nosso lar!",
+    "Lista de presentes para o chá de casa nova. Escolha um presente e nos ajude a montar nosso lar!",
 };
 
 export default function RootLayout({
