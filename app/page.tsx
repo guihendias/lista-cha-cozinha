@@ -44,10 +44,25 @@ export default async function Home() {
           <div className="h-px flex-1 bg-gold" />
         </div>
 
-        <p className="mx-auto mt-5 max-w-sm text-sm leading-relaxed text-text-light">
-          Estamos montando nosso lar! Escolha um presente da lista e nos ajude a
-          deixar nossa casa nova com a nossa cara.
-        </p>
+        <div className="mx-auto mt-5 max-w-md space-y-3 text-sm leading-relaxed text-text-light">
+          <p>
+            Nosso novo lar está ficando ainda mais especial, e queremos
+            compartilhar esse momento com pessoas que fazem parte da nossa
+            história! 🤍
+          </p>
+          <p>
+            Preparamos uma lista de presentes com muito carinho para nos ajudar
+            a completar nosso cantinho.
+          </p>
+          <p>
+            Escolha o item que desejar em nossa lista e, marque sua escolha por
+            aqui para evitar itens repetidos e leve o presente físico no dia do
+            nosso chá.
+          </p>
+          <p>
+            Será uma alegria celebrar esse novo capítulo ao lado de vocês!
+          </p>
+        </div>
       </header>
 
       <GiftGrid gifts={gifts} />
